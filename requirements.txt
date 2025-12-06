@@ -1,0 +1,11 @@
+torch
+transformers
+albumentations
+pillow
+numpy
+fpdf2
+matplotlib
+torchvision
+Scikit-learn
+seaborn
+tqdm
